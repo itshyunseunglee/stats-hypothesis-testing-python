@@ -6,4 +6,4 @@ The methods covered are independent samples t-test, paired samples t-test, z-tes
 
 All datasets are in the `data/` folder. Dependencies are pandas, numpy, scipy, statsmodels, and seaborn.
 
-View the notebook on nbviewer: [practice.ipynb](https://nbviewer.org/github/hyunseunglee/stats-hypothesis-testing-python/blob/main/practice.ipynb)
+View the notebook on nbviewer: [practice.ipynb](https://nbviewer.org/github/itshyunseunglee/stats-hypothesis-testing-python/blob/main/practice.ipynb)
